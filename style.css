@@ -1,0 +1,32 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,serif;background:#f4f8fb;color:#1d2b36;line-height:1.6}
+header{position:sticky;top:0;background:white;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;box-shadow:0 2px 12px rgba(0,0,0,.08);z-index:10}
+.logo{font-size:22px;font-weight:bold;color:#0a6ebd}
+.logo span{color:#16a34a}
+nav a{color:#1d2b36;text-decoration:none;margin-left: 16px;font-weight:bold;font-size:15px }
+nav a:hover{color:#0a6ebd}
+.hero{background:linear-gradient(rgba(4,60,105,.75),rgba(4,60,105,.75)),url('https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=1200') center/cover;color:white;text-align: center;padding: 90px 20px}
+.hero h1{font-size: 42px;margin-bottom: 12px}
+.hero p{font-size:18px;max-width:600px;margin:0 auto 24px}
+.btn{display:inline-block;padding:13px 24px;border-radius:30px;text-decoration: none;font-weight:bold;margin:6px}
+.btn-green{background: #16a34a;color:white}
+.btn-white{background: white;color:#0a6ebd}
+section{max-width: 1050px;margin:auto;padding:50px 20px}
+h2{text-align:center;color:#0a6ebd;font-size: 30px;margin-bottom:28px}
+.grid{display: grid;grid-template-columns:repeat(auto-fit,minmax(220px, 1fr));gap:18px }
+.card{background: white;padding:26px;border-radius: 16px;box-shadow:0 4px 18px rgba(0,0,0,.07);text-align:center;transition:.3s}
+.card:hover{transform:translateY(-5px)}
+.card .icon{font-size: 40px}
+.card h3{margin:10px 0;color: #084d82}
+footer{background: #0b2538;color: white;text-align:center;padding:28px 20px}
+input,select,textarea{width:100%;padding:13px;margin:8px 0 16px;border:1px solid #ccc;border-radius: 10px}
+form{background: #0b2538;padding: 26px;border-radius:16px;box-shadow: 0 4px 18px rgba(0,0,0,.07)}
+@media(max-width:700px){header{flex-direction:column;gap: 10px}nav a{margin:0 7px;font-size:14px}.hero h1{font-size: 32px}}
+.page-hero{background: #0a6ebd;color:white;text-align:center;padding:50px 20px}
+.page-hero h1{font-size: 36px}
+.card img{width:100%;height:160px;object-fit:cover;border-radius: 12px;margin-bottom: 12px}
+.doc img{width: 120px;height: 120px;object-fit:cover;border-radius: 50%}
+.two{display: grid;grid-template-columns: repeat(auto-fit,minmax(280px,1fr));gap: 24px;align-items: center}
+.two img{width: 100%;border-radius: 16px}
+.price{color: #16a34a;font-weight:bold}
+

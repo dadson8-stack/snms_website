@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contacts-SNM MEDICAL CENTRE</title>
+</head>
+
+
+<body>
+<header>
+    <div class="logo">🏥SNM <span>Medical centre</span></div>
+    <nav>
+        <a href="snm.html">Home</a>
+        <a href="service.html">Services</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="about us.html">About</a>
+        <a href="contuct.html">Contacts</a>
+    </nav>
+</header>
+<div class="hero">
+    <h1>Contact & Book Appointment</h1>
+    <p>We reply on WhatsApp fast</p>
+
+
+</div>
+<section>
+
+    <div class="two">
+        <div>
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800" alt="image">
+            <p style="margin-top: 16px">Matugga,Mityana Road, Wakiso<br>📞0753648603 / 0783979944<br>Open 24Hours</p>
+
+
+    </div>
+        <form onsubmit="sendWhatsApp(event)">
+            <label>Your Name</label><input id="name" required placeholder="eg Matovu Dadson">
+            <label>Phone Number</label><input id="phone" required placeholder="0700...">
+            <label>Service Needed</label>
+            <select id="services"><option>Emergency</option><option>Maternity / Antenatal</option><option>Doctor Consultation</option><option>Laboratory Test</option><option>Dental</option><option>Ka TV</option></select>
+            <label>Message</label><textarea id="msg" rows="4" required placeholder="How can we help you"></textarea>
+                <button class="btn btn-green" style="border:none;width: 100%;cursor:pointer">Send via WhatsApp</button>
+
+        </form></div>
+</section>
+<footer>
+    <p><b>SMN Medical center</b> - Matugga, Wakiso District</p>
+    <p>Open 24 hours | 📞+256 753 648 603 / 0783979944</p>
+</footer>
+<script>
+    function sendWhatsApp(e){e.preventDefault();
+    let text=`Hello SNM, I am ${name.value}, Phone: ${phone.value}. I need:${service.value}. ${msg.value}`;
+    window.open('https://wa.me/256753648603?text='+encodeURIComponent(text));}
+
+</script>
+</body>
+</html>
